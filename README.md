@@ -40,4 +40,4 @@ Desarrollo de 10 ejercicios básicos de Programación Orientada a Objetos (POO) 
 
 ## Guía de los ejercicios
 
-[Ver la explicación de los 10 ejercicios de POO en PHP](./guia.md)
+[Ver la explicación de los 10 ejercicios de POO en PHP](guia.md)
